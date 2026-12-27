@@ -34,12 +34,3 @@ Alternatively, you can find me here:
 - **GitHub:** [github.com/NurulIslam96](https://github.com/NurulIslam96)
 
 ---
-
-## ⚙️ Local Development Setup
-
-To clone and run this portfolio application locally on your machine:
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/NurulIslam96/your-repo-name.git](https://github.com/NurulIslam96/your-repo-name.git)
-   cd your-repo-name
